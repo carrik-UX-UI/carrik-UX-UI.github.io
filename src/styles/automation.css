@@ -1,0 +1,296 @@
+
+.case-automation {
+  --main-color: #549bbc;
+  --main-color-dark: #457591;
+  --main-color-light: #518ca4;
+  --side-color: #F8F9FA;
+  --hover-color: #457fa0;
+  --text-dark: #263238;
+  --text-light: #607D8B;
+  --white: #ffffff;
+  --shadow-light: rgba(0, 0, 0, 0.05);
+  --shadow-medium: rgba(36, 135, 87, 0.25);
+  --border-radius: 10px;
+  --transition: all 0.3s ease;
+}
+
+
+.case-automation .automation-hero {
+  display: flex;
+  flex-wrap: wrap;
+  background: linear-gradient(95deg, var(--main-color) 12.81%, var(--main-color-light) 45.2%, var(--main-color-dark) 93.79%);
+  box-shadow: 0px 4px 4px 0px var(--shadow-medium);
+  position: relative;
+  width: 85%;
+  height: 50%;
+  margin: 100px auto 0;
+  padding-bottom: 2rem;
+  border-radius: var(--border-radius);
+}
+
+.case-automation .automation-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+  color: var(--white);
+}
+
+.case-automation .automation-title {
+  font-size: 3rem;
+  color: var(--white);
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.case-automation .automation-subtitle {
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+
+.case-automation .svg-container {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--white);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  box-shadow: 0 2px 4px var(--shadow-light);
+  position: relative;
+  overflow: hidden;
+  margin: 2rem 0;
+}
+
+
+.case-automation .svg-node-group {
+  transition: transform 0.2s ease-out;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.case-automation .svg-node-group.active {
+  transform: scale(1.08);
+}
+
+.case-automation .node-rect {
+  fill: #e0f7fa;
+  stroke: var(--main-color);
+  stroke-width: 2px;
+  transition: fill 0.2s ease;
+}
+
+.case-automation .node-rect.active {
+  fill: var(--main-color);
+}
+
+.case-automation .node-text {
+  font-family: "Hind-Regular", sans-serif;
+  font-size: 14px;
+  fill: var(--text-dark);
+  text-anchor: middle;
+  dominant-baseline: central;
+  transition: fill 0.2s ease;
+}
+
+.case-automation .node-text.active {
+  fill: var(--white);
+}
+
+.case-automation .arrow-line-svg {
+  stroke: var(--text-light);
+  stroke-width: 2px;
+  marker-end: url(#arrowhead);
+}
+
+
+.case-automation .svg-icon {
+  position: absolute;
+  font-size: 1.15rem;
+  line-height: 1;
+  width: 1.8rem;
+  height: 1.8rem;
+  display: grid;
+  place-items: center;
+  color: var(--text-dark);
+  background: #fff;
+  border: 1px solid var(--main-color);
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(38, 50, 56, 0.16);
+  pointer-events: none;
+  z-index: 10;
+}
+
+.case-automation .svg-icon.excel {
+  color: #1e8449;
+}
+
+
+.case-automation .tech-icon-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.case-automation .tech-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: var(--text-light);
+  font-size: 0.875rem;
+}
+
+.case-automation .tech-icon i {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--main-color);
+}
+
+
+.case-automation .highlight-box {
+  background-color: var(--side-color);
+  border-left: 4px solid var(--main-color);
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0.5rem;
+}
+
+
+.case-automation .impact-section {
+  background: var(--side-color);
+  width: 100%;
+  padding: 20px 0;
+  margin: 2rem 0;
+}
+
+.case-automation .bar-label,
+.case-automation .time-text,
+.case-automation .savings-text {
+  font-family: "Hind-Regular", sans-serif;
+  text-anchor: middle;
+  fill: var(--text-dark);
+}
+
+.case-automation .bar-label {
+  font-size: 16px;
+}
+
+.case-automation .time-text {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.case-automation .savings-text {
+  font-size: 28px;
+  font-weight: bold;
+  fill: var(--main-color);
+}
+
+
+@media only screen and (max-width: 768px) {
+  .case-automation .automation-hero {
+    width: 90%;
+  }
+  
+  .case-automation .automation-title {
+    font-size: 2rem;
+  }
+  
+  .case-automation .automation-subtitle {
+    font-size: 1.2rem;
+  }
+  
+  .case-automation .tech-icon i {
+    font-size: 2rem;
+  }
+  
+  .case-automation .tech-icon-container {
+    gap: 1rem;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .case-automation .automation-hero {
+    width: 95%;
+    margin-top: 50px;
+  }
+  
+  .case-automation .automation-title {
+    font-size: 1.5rem;
+    padding: 1rem;
+  }
+  
+  .case-automation .automation-subtitle {
+    font-size: 1rem;
+  }
+  
+  .case-automation .tech-icon-container {
+    gap: 0.5rem;
+  }
+  
+  .case-automation .tech-icon i {
+    font-size: 1.5rem;
+  }
+}
+
+
+.case-automation .automation-img-group {
+  --media-w: min(94vw, 1600px);
+  --media-gap: 2rem;
+  --img-h: clamp(200px, calc((var(--media-w) - var(--media-gap) - 36px) / 2.494 + 12px), 680px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--media-gap);
+  width: var(--media-w);
+  max-width: 100%;
+  margin: 2rem auto;
+  box-sizing: border-box;
+}
+.case-automation .automation-img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: var(--img-h);
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(36, 135, 187, 0.10), 0 1.5px 8px rgba(36, 135, 187, 0.08);
+  object-fit: contain;
+  border: 3px solid #e0f7fa;
+  background: linear-gradient(135deg, #fafdff 80%, #e0f7fa 100%);
+  padding: 4px;
+  box-sizing: border-box;
+}
+.case-automation .automation-img--fill {
+  object-fit: cover;
+  object-position: center;
+  background: #fff;
+}
+.case-automation .automation-img:hover {
+  box-shadow: 0 8px 24px rgba(36, 135, 187, 0.18), 0 2px 12px rgba(36, 135, 187, 0.12);
+  border-color: var(--main-color);
+}
+@media only screen and (max-width: 900px) {
+  .case-automation .automation-img-group {
+    --img-h: 260px;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 92%;
+  }
+  .case-automation .automation-img {
+    width: auto;
+    max-width: 100%;
+  }
+} 

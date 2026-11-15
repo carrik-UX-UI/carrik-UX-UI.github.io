@@ -1,0 +1,144 @@
+
+
+.case-movie {
+    --main-color: #573A73;
+    --hover-color: #2d1c3d;
+    --side-color:  #c2a8eb;
+  }
+
+
+  
+.case-movie .hero {
+    display: flex;
+    flex-wrap: wrap;
+    background: linear-gradient(94.65deg, #8D61B7 12.81%, #815AA7 28.84%, #573A73 93.79%);
+    position: relative;
+    width: 85%;
+    height: 50%;
+    margin:auto;
+    margin-top: 100px; 
+    padding-bottom: 2rem;
+    border-radius: 10px;
+
+}
+
+.case-movie .hero_logo {
+    width:3rem;
+    height: min-content;
+    margin: 1rem 100% 1rem 1rem;
+}
+
+.case-movie .hero_ui {
+    width: 600px;   
+    max-width: 90%;
+    margin: auto;
+    padding-left: min(2%, 50px);
+    
+}
+
+.case-movie .title {
+    font-size: 3rem;
+    color: white;
+    margin: auto;
+    padding-right: min(1%, 50px);
+    text-align: center;
+  }
+
+.case-movie .solution {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    width: 90%;
+    height: auto;
+    margin: auto;
+    box-sizing: border-box;
+    padding-left: 50px;
+    
+}
+
+.case-movie .solution .section {
+    width: 48%;
+    height: auto;
+    
+}
+
+.case-movie .solution .section a {
+    margin: auto;
+}
+
+.case-movie .project_link {
+    font-size: 1.3rem;
+    text-decoration: underline;
+    color: #521AF1;
+    margin: 1.5rem auto;
+    text-align: center;
+    
+}
+.case-movie .one_image_container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin: auto;
+    
+    
+}
+.case-movie .one_image_container img {
+    width: 100%;
+    margin: auto;
+    border-radius: 10px;    
+}
+
+.case-movie .one_image_container_mobile {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin: auto;
+    
+  
+}   
+
+.case-movie .one_image_container_mobile img {
+    width: 30%; 
+    margin: auto;
+    border-radius: 10px; 
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+.case-movie .one_image_container .explain {
+    font-size: 2px;   
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+    text-align: left;
+}
+
+
+
+
+
+
+
+@media only screen and (max-width: 768px) {
+
+    
+    
+    .case-movie .to-top {
+        padding: 5%;
+    }
+
+    .case-movie .project_link {
+        font-size: 1rem;
+    }
+
+    .case-movie .title {
+        font-size: 2rem;
+        margin: 1rem auto;
+    }
+
+}

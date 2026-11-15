@@ -1,0 +1,278 @@
+
+
+.case-qualifly {
+    --main-color: #ffb834;
+    --hover-color: #e6a62f;
+    
+    --side-color: #FFFDD1;
+    --background: #FCFCFC;
+  
+  }
+
+.case-qualifly {
+    font-family:"Hind-Regular";
+    z-index: -1;  
+}
+
+
+
+
+
+
+
+  
+
+  
+    
+
+ 
+
+  
+  
+  
+
+
+.case-qualifly .to-top {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    padding: 2%;
+}
+
+
+.case-qualifly .to-top.hidden {
+    display: none;
+  }
+
+
+  
+  .case-qualifly .hero {
+    display: flex;
+    flex-wrap: wrap;
+    background: linear-gradient(95deg, #FFFDD1 28.84%, #FDCB6A 47.63%, #FFCE70 93.79%);
+    box-shadow: 0px 4px 4px 0px rgba(138, 156, 37, 0.25);
+    position: relative;
+    width: 85%;
+    height: 50%;
+    margin:auto;
+    margin-top: 100px; 
+    padding-bottom: 2rem;
+    border-radius: 10px;
+
+}
+
+.case-qualifly .hero_logo {
+    width:3rem;
+    height: min-content;
+    margin: 1rem 100% 1rem 1rem;
+}
+
+.case-qualifly .hero_ui {
+    width: 600px;   
+    max-width: 90%; 
+    margin: auto;
+    padding-left: min(2%, 50px);
+    
+}
+
+.case-qualifly .title {
+    font-size: 3rem;
+    color: #525252;
+    margin: auto;
+    padding-right: min(1%, 50px);
+    text-align: center;
+  }
+
+
+
+.case-qualifly .date {
+    position: absolute;
+    bottom: 20px;
+    right: 10px;
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+.case-qualifly h1 {
+    font-size: 48px;
+    
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.case-qualifly .brief {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    width: 80%;
+    font-size: 28px;
+    text-align: left;
+    margin: auto;
+    
+}
+
+.case-qualifly h2 {
+    font-family:"Hind-Bold";
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.case-qualifly h3 {
+    font-family:"Hind-Medium";
+    font-weight: 595;
+    font-size: 22px;
+    padding-left: 8%;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+.case-qualifly .description {
+    font-size: 22px;
+    width: 85%;
+    margin: auto;
+    margin-bottom: 50px;
+
+}
+
+
+
+
+.case-qualifly .project_link {
+    font-size: 22px;
+    text-decoration: underline;
+    color: #521AF1;
+    margin: auto;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+
+
+.case-qualifly .section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    width:100%;
+    margin: 1.5rem auto;
+    
+    
+}
+
+.case-qualifly .section .box {
+
+    margin: 1.5rem auto;
+    width: 80%;
+    
+}
+
+
+
+
+
+
+.case-qualifly .two_img {
+    display: flex;
+    flex-wrap: wrap;
+    margin-inline: 5%;
+
+}
+.case-qualifly .two_img img {
+    width: 45%;
+    margin: auto;
+}
+.case-qualifly .section .box .explain {
+    font-size: 22px;
+    margin: 1rem auto;
+    min-width: 300px;
+    text-align: left;
+    overflow: hidden; 
+}
+
+.case-qualifly .section .box  p {
+    font-size: 22px;
+    margin:1.5rem auto;
+
+}
+
+.case-qualifly .left_img {
+    max-width: 600px;
+    margin: 1rem auto;
+    margin-right: 1rem;
+    float: left;
+}
+.case-qualifly .down_img {
+    width: 100%;
+    margin: auto;
+    padding-bottom: 50px;
+
+}
+
+.case-qualifly .text_link {
+    color:var(--hover-color);
+    font-size: 20px;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 2%;
+    padding-top: 20px;
+}
+
+
+
+
+
+.case-qualifly .button {
+    width: 250px;
+    height:auto;
+    padding: 20px;;
+    background-color: var(--main-color);
+    border-radius: 10px;
+    font-size: 30px;
+    font-family:"Hind-Bold";
+    color: white;
+    text-align: center;
+    margin: auto;
+    text-decoration: none;
+    display: block;
+    margin-top: 100px;
+    margin-bottom: 100px;
+
+}
+
+.case-qualifly .button:hover {
+    background-color: var(--hover-color);
+    color: white;
+    text-decoration: none;
+    transition: 0.5s;
+    transform: translateY(-10px);
+}
+
+@media only screen and (max-width: 768px) {
+
+    
+    
+    .case-qualifly .to-top {
+        padding: 5%;
+    }
+
+
+    .case-qualifly .section .box {
+        width: 90%;
+      }
+    .case-qualifly .section .box .explain {
+        width: 100%;
+    }
+
+    .case-qualifly .section .box {
+        margin: 0 auto;
+      }
+
+      .case-qualifly .title {
+        font-size: 2rem;
+
+    }
+  }
