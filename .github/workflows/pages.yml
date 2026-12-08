@@ -5,6 +5,7 @@ on:
     branches:
       - index_react
       - main
+  workflow_dispatch:
 
 permissions:
   contents: read
