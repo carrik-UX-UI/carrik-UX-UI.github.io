@@ -6,7 +6,7 @@ export const site = {
   github: "https://github.com/carrik-UX-UI/carrik-UX-UI.github.io",
   linkedin: "https://www.linkedin.com/in/carrik-choi/",
   resumeUrl: import.meta.env.VITE_RESUME_URL || "",
-  footer: "© 2025 Carrik | Portfolio. Built & designed by Carrik.",
+  footer: "© 2026 Carrik | Portfolio. Built & designed by Carrik.",
   chat: {
     apiUrl: "https://890651.xyz/v1/chat/completions",
     buttonText: "Ask",

@@ -22,10 +22,10 @@ export function SiteLayout() {
           </Link>
           <nav className="navbar-links">
             <Link to="/about">About</Link>
+            <AskChat />
           </nav>
         </div>
       </header>
-      <AskChat />
       <Outlet />
       <Footer />
     </>
